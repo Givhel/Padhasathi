@@ -1,0 +1,23 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.env
+
+# Database
+backend/padhasathi.db
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.production
